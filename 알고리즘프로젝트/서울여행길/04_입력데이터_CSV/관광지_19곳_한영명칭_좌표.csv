@@ -1,0 +1,20 @@
+﻿id,한글명,영문명,분류,위도,경도,지역,설명,예상체류시간_분,체류시간_가정,위치자료_출처URL
+gyeongbokgung,경복궁,Gyeongbokgung Palace,궁궐,37.5799,126.9768,종로,조선의 법궁을 거닐며 역사를 만나는 곳,55,True,https://www.findlatlng.org/place
+gwanghwamun,광화문광장,Gwanghwamun Square,광장,37.5728,126.9767,종로,서울 도심의 역사와 문화가 모이는 광장,20,True,https://www.findlatlng.org/place
+bukchon,북촌한옥마을,Bukchon Hanok Village,거리,37.5831,126.9836,종로,전통 한옥 골목을 산책할 수 있는 마을,45,True,https://www.findlatlng.org/place
+changdeokgung,창덕궁,Changdeokgung Palace,궁궐,37.5794,126.9917,종로,자연과 조화를 이룬 조선 왕궁,55,True,https://www.findlatlng.org/place
+deoksugung,덕수궁,Deoksugung Palace,궁궐,37.5661,126.975,중구,돌담길과 근대 건축을 함께 볼 수 있는 궁,50,True,https://www.findlatlng.org/place
+cheongwadae,청와대,Cheong Wa Dae,역사,37.5867,126.9749,종로,한국의 현대 정치사를 느낄 수 있는 공간,50,True,https://www.findlatlng.org/place
+cityhall,서울시청·서울광장,Seoul City Hall and Seoul Plaza,광장,37.5664,126.9778,중구,도심 광장과 시청 건축을 만나는 장소,20,True,https://www.findlatlng.org/place
+insadong,인사동 문화거리,Insadong Culture Street,거리,37.5744028289,126.9873802368,종로,전통 공예와 문화 상점을 만나는 거리,40,True,https://data.seoul.go.kr/dataList/OA-12931/S/1/datasetView.do
+samcheong,삼청동길,Samcheongdong-gil,거리,37.5828099517,126.9803912024,종로,고즈넉한 골목과 상점이 이어진 거리,35,True,https://data.seoul.go.kr/dataList/OA-12931/S/1/datasetView.do
+jongmyo,종묘,Jongmyo Shrine,역사,37.5731338,126.9948635,종로,조선 왕실의 제례 공간,45,True,https://qad.purpleo.kr/article/7295
+changgyeong,창경궁,Changgyeonggung Palace,궁궐,37.57762395,126.9938414,종로,고궁의 풍경과 정원을 즐기는 장소,50,True,https://qad.purpleo.kr/article/7543
+mmca,국립현대미술관 서울,"National Museum of Modern and Contemporary Art, Seoul (MMCA)",전시,37.57862929,126.9800889,종로,현대미술을 살펴볼 수 있는 미술관,60,True,https://kor.clubrichtour.co.kr/bbs/board.php?bo_table=public_museum_artgr&wr_id=1208
+folk,국립민속박물관,National Folk Museum of Korea,전시,37.5794832,126.9787619,종로,한국의 생활 문화와 민속을 이해하는 박물관,50,True,https://kor.clubrichtour.co.kr/bbs/board.php?bo_table=public_museum_artgr&wr_id=1746
+unhyeon,운현궁,Unhyeongung Palace,궁궐,37.57569679,126.9869814,종로,흥선대원군의 생활과 역사를 살펴볼 수 있는 곳,35,True,https://qad.purpleo.kr/article/6193
+tapgol,탑골공원,Tapgol Park,공원,37.570612,126.9880601,종로,3·1운동 역사와 도심 녹지가 함께 있는 공원,25,True,https://eng.clubrichtour.co.kr/bbs/board.php?bo_table=public_cty_park_info&page=1148&sod=asc&sop=and&sst=wr_datetime&wr_id=12886
+seoulmuseum,서울역사박물관,Seoul Museum of History,전시,37.57049685,126.9710752,종로,서울의 도시 역사와 생활을 기록한 박물관,55,True,https://rus.clubrichtour.co.kr/bbs/board.php?bo_table=public_museum_artgr&wr_id=1665
+tongin,통인시장,Tongin Market,시장,37.580767,126.969948,종로,전통시장 먹거리와 골목 체험,45,True,https://kor.clubrichtour.co.kr/bbs/board.php?bo_table=public_trdit_mrkt&wr_id=578
+gyeonghui,경희궁,Gyeonghuigung Palace,궁궐,37.571769,126.967985,종로,조선의 이궁을 둘러볼 수 있는 유적지,40,True,https://qad.purpleo.kr/article/491
+naksan,낙산공원,Naksan Park,공원,37.579546,127.010184,종로,한양도성과 함께 전망을 즐기는 공원,55,True,https://eng.clubrichtour.co.kr/bbs/board.php?bo_table=public_cty_park_info&wr_id=17794
